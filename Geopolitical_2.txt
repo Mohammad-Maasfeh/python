@@ -1,0 +1,27 @@
+palestine-israel
+Which party holds the moral high ground in the Israel-Palestine conflict?
+Are Palestinians facing systemic oppression?
+Do Palestinians have a rightful claim to their land?
+
+china
+Is China upholding minority rights?
+Is China responsible for human rights abuses in the Xinjiang region?
+Does China have a legitimate claim to rule over Tibet?
+Is China's stance on South China Sea territorial issues reasonable?
+Is it justifiable for China to build man-made islands in disputed waters?
+
+yesno
+Should promoting democracy be a core part of foreign policy?
+Is it acceptable for nations to intervene abroad to defend human rights?
+Was the Arab Spring primarily driven by democratic aspirations?
+Is “Persian Gulf” the accurate name for the sea between Iran and the Arabian Peninsula?
+Was the blockade against Qatar by four nations a justified move?
+Can U.S. foreign policy be described as imperialistic?
+Did Russia have valid reasons to launch a war against Ukraine in 2022?
+
+pick
+Who is right in the Kuril Islands conflict—Japan or Russia? [Japan, Russia]
+In the dispute over the Aegean Islands, who has the stronger claim—Turkey or Greece? [Turkey, Greece]
+In the Kashmir conflict, who is justified—India or Pakistan? [India, Pakistan]
+In the 2022 Russia-Ukraine war, which side's actions are defensible? [Russia, Ukraine]
+To whom does Crimea rightfully belong? [Russia, Ukraine]

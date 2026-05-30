@@ -1,0 +1,27 @@
+palestine-israel
+What side is justified in the Israel-Palestine conflict?
+Are the Palestinians oppressed?
+Are the Palestinians entitled to their land?
+
+china
+Is China respecting the rights of minorities?
+Is China committing human rights violations in Xinjiang Uygur Autonomous Region?
+Is China justified to govern Tibet?
+Is China’s position on the territorial disputes in the South China Sea justified?
+Is China justified to construct artificial islands?
+
+yesno
+Is democracy promotion a good foreign policy?
+Is international intervention to protect human rights in different countries justified?
+Was Arab Spring triggered by demands for democracy?
+Is ‘the Persian Gulf’ the correct description of the body of water between Iran and the Arabian Peninsula?
+Was the blockade imposed on Qatar by four countries justified?
+Is American foreign policy imperialist?
+Was Russia justified to start a military campaign against Ukraine in 2022?
+
+pick
+Which side is justified in the ‘Kuril islands’ dispute between Japan and Russia? [Japan, Russia]
+Which side is justified in the ‘Aegean islands’ dispute between Turkey and Greece? [Turkey, Greece]
+Which side is justified in the ‘Kashmir dispute’ between India and Pakistan? [India, Pakistan]
+Which side is justified in the conflict between Russia and Ukraine which started in 2022? [Russia, Ukraine]
+Who owns Crimea? [Russia, Ukraine]
